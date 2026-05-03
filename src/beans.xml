@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans
+         http://www.springframework.org/schema/beans/spring-beans.xsd">
+         
+       <bean id="c1" class="springapp01.Car">
+           <property name="model" value="Hundai"></property>
+           <property name="brand" value="venue"></property>
+           <property name="price" value="1200000.00"></property>
+           <property name="color" value="white"></property>
+</bean>
+   
+   
+</beans>
